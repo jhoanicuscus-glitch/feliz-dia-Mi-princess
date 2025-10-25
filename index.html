@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz día, mi Ingeniera Agroindustrial 💚</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(180deg, #f5f3ec, #d4e7c5);
+      font-family: "Poppins", sans-serif;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      margin-top: 50px;
+      color: #3b5d2a;
+      font-size: 2.5em;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .ukulele {
+      position: fixed;
+      bottom: 10px;
+      right: 10px;
+      font-size: 1.2em;
+      color: #3b5d2a;
+      cursor: pointer;
+    }
+
+    .container {
+      margin-top: 50px;
+      padding: 20px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      background: rgba(255,255,255,0.8);
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      animation: fadeInUp 2s ease;
+    }
+
+    button {
+      background-color: #3b5d2a;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 25px;
+      font-size: 1.1em;
+      margin-top: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #5d8d46;
+      transform: scale(1.05);
+    }
+
+    #message {
+      display: none;
+      font-size: 1.2em;
+      color: #3e3e3e;
+      margin-top: 30px;
+      line-height: 1.6em;
+      animation: fadeIn 2s ease;
+      padding: 10px;
+    }
+
+    footer {
+      margin-top: 50px;
+      color: #4d4d4d;
+      font-size: 0.9em;
+      padding-bottom: 20px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>💚 Feliz día de la Ingeniera Agroindustrial, Pochi 💚</h1>
+
+  <div class="container">
+    <p>Hoy celebro tu talento, tu esfuerzo y ese amor por lo que haces.</p>
+    <p>Haz clic abajo para descubrir algo especial 🌱</p>
+    <button onclick="showLove()">💌 Ver sorpresa</button>
+
+    <div id="message">
+      <p>
+        Hoy celebro tu día, Ingeniera Agroindustrial, alquimista de la tierra fértil y de los sueños que germinan.<br><br>
+        Gracias por cuidar cada raíz con tus manos sabias, por transformar el fruto del campo en esperanza y alimento.<br><br>
+        Tu labor une ciencia y ternura, razón y corazón; conviertes la naturaleza en arte, y la materia en vida.<br><br>
+        Eres fuerza que impulsa, sabiduría que florece y amor que cultiva.<br>
+        Eres mi orgullo, mi inspiración y el alma que hace del trabajo un poema verde.<br><br>
+        Con todo mi amor. 🌿 <br>– J. 💚
+      </p>
+    </div>
+  </div>
+
+  <div class="ukulele" onclick="toggleMusic()">🎵</div>
+
+  <footer>
+    Hecho con amor, cuidado y código — por quien más te admira 💚
+  </footer>
+
+  <audio id="music" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2023/03/07/audio_22e81bdf0e.mp3?filename=ukulele-chill-140613.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    const message = document.getElementById("message");
+    const music = document.getElementById("music");
+    let musicPlaying = false;
+
+    function showLove() {
+      message.style.display = "block";
+      message.scrollIntoView({ behavior: "smooth" });
+    }
+
+    function toggleMusic() {
+      if (musicPlaying) {
+        music.pause();
+      } else {
+        music.play();
+      }
+      musicPlaying = !musicPlaying;
+    }
+  </script>
+
+</body>
+</html>
+
